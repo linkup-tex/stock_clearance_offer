@@ -327,7 +327,7 @@
 
             <!-- কম্বো অফার সিলেক্টর -->
             <div class="offers-grid">
-                <div class="offer-card" onclick="selectOffer(1, 299, this)">
+                <div class="offer-card" onclick="selectOffer(1, 300, this)">
                     <div class="discount-tag">১০০৳ ছাড়</div>
                     <div class="offer-title">১টি টি-শার্ট</div>
                     <div class="price-box">
@@ -337,8 +337,8 @@
                     <div class="offer-save">ট্রায়াল প্যাক</div>
                 </div>
 
-                <div class="offer-card" onclick="selectOffer(2, 499, this)">
-                    <div class="discount-tag">২৫০৳ ছাড়</div>
+                <div class="offer-card" onclick="selectOffer(2, 500, this)">
+                    <div class="discount-tag">৩০০৳ ছাড়</div>
                     <div class="offer-title">২টি টি-শার্ট (কম্বো)</div>
                     <div class="price-box">
                         <span class="old-price">৳ ৮০০</span>
@@ -347,7 +347,7 @@
                     <div class="offer-save">স্মার্ট সেভিং প্যাক</div>
                 </div>
 
-                <div class="offer-card active" onclick="selectOffer(3, 749, this)">
+                <div class="offer-card active" onclick="selectOffer(3, 700, this)">
                     <div class="popular-badge">BEST VALUE</div>
                     <div class="discount-tag">৫০০৳ ছাড়</div>
                     <div class="offer-title">৩টি টি-শার্ট (মেগা কম্বো)</div>
@@ -367,8 +367,8 @@
                 <input type="hidden" name="from_name" value="LinkUp Tex Website">
                 
                 <!-- ডাইনামিক ফিল্ডস -->
-                <input type="hidden" id="hidden_package" name="Selected Package" value="3 T-Shirts (Tk 749)">
-                <input type="hidden" id="hidden_grand_total" name="Grand Total" value="Tk 829">
+                <input type="hidden" id="hidden_package" name="Selected Package" value="3 T-Shirts (Tk 700)">
+                <input type="hidden" id="hidden_grand_total" name="Grand Total" value="Tk 780">
 
                 <label for="name">আপনার নাম *</label>
                 <input type="text" id="name" name="Customer Name" placeholder="সম্পূর্ণ নাম লিখুন" required>
@@ -398,15 +398,15 @@
                 <div class="price-summary">
                     <div class="summary-row">
                         <span>প্রোডাক্ট মূল্য:</span>
-                        <span id="productPrice">৳ ৭০০</span>
+                        <span id="productPrice">৳ 700</span>
                     </div>
                     <div class="summary-row">
                         <span>ডেলিভারি চার্জ:</span>
-                        <span id="deliveryCharge">৳ ৮০</span>
+                        <span id="deliveryCharge">৳ 80</span>
                     </div>
                     <div class="summary-row total">
                         <span>সর্বমোট মূল্য:</span>
-                        <span id="grandTotal">৳ ৭৮০</span>
+                        <span id="grandTotal">৳ 780</span>
                     </div>
                 </div>
 
@@ -435,7 +435,7 @@
 
     <script>
         let selectedQty = 3;
-        let selectedPrice = 749;
+        let selectedPrice = 700;
 
         function selectOffer(qty, price, element) {
             selectedQty = qty;
